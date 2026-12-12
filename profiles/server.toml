@@ -1,0 +1,4 @@
+# 无图形界面的 Linux 主机，计划用 Paseo CLI 管理后台服务。
+extends = "common"
+os = "linux"
+tools = ["nodejs", "paseo-cli"]

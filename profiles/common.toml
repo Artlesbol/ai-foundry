@@ -1,0 +1,4 @@
+# MacBook 与服务器共用的规划清单。当前仅用于记录，不会触发安装。
+tools = ["git", "zsh", "github-cli", "codex-cli"]
+skills = []
+optional_tools = ["mihomo"]

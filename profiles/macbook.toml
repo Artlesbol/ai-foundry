@@ -1,0 +1,5 @@
+# Apple Silicon MacBook，保留共用清单里的 Codex CLI。
+extends = "common"
+os = "macos"
+arch = "arm64"
+tools = ["paseo-desktop", "codex-desktop"]
